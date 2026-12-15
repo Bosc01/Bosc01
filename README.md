@@ -3,7 +3,7 @@
 CS and Linguistics at UT Austin. I build backend systems, retrieval pipelines, and LLM agents, and I like proving with numbers that they work.
 
 **Now**
-- Engineering at **[BetterCampus](https://bettercampus.com)**, a browser extension used by 3M+ students. 70+ pull requests across the planner, notifications, calendar sync, Stripe webhooks, and CI.
+- Engineering at **[BetterCampus](https://bettercampus.com)**, a browser extension used by 2M+ students. 70+ pull requests across the planner, notifications, calendar sync, Stripe webhooks, and CI.
 
 **Before**
 - SWE Intern at **IBM (HashiCorp)**, Summer 2026
