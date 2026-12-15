@@ -16,7 +16,7 @@ CS and Linguistics at UT Austin. I build backend systems, retrieval pipelines, a
 | [limit-order-book](https://github.com/Bosc01/limit-order-book) | C++20 matching engine, 68.9M ops/s on one thread with zero heap allocations |
 | [vecstore](https://github.com/Bosc01/vecstore) | HNSW written from scratch in NumPy, higher recall than FAISS HNSW at matched settings |
 | [medical-case-retrieval-agent](https://github.com/Bosc01/medical-case-retrieval-agent) | Cross-encoder reranking over 764 PubMed case reports, with the negative results kept |
-| [stay](https://github.com/Bosc01/stay) | Claude-backed triage that helps dog owners before a shelter surrender |
+| [stay](https://github.com/Bosc01/stay) | Claude-backed triage for dog owners close to a shelter surrender. Live at [trystay.org](https://trystay.org) in a pilot with Austin Pets Alive |
 
 **Stack:** Python, C++, TypeScript, FastAPI, React, Expo, Supabase, Redis, FAISS, Claude API
 
