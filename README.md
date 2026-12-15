@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hi, I am Harekas
 
-<!--
-**Bosc01/Bosc01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS and Linguistics at UT Austin. I build backend systems, retrieval pipelines, and LLM agents, and I like proving with numbers that they work.
 
-Here are some ideas to get you started:
+**Now**
+- Engineering at **[BetterCampus](https://bettercampus.com)**, a browser extension used by 3M+ students. 70+ pull requests across the planner, notifications, calendar sync, Stripe webhooks, and CI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Before**
+- SWE Intern at **IBM (HashiCorp)**, Summer 2026
+- **Genpact**, **Realproton**, **Credence Management Solutions**
+
+**Projects worth a look**
+
+| Project | What it does |
+| --- | --- |
+| [limit-order-book](https://github.com/Bosc01/limit-order-book) | C++20 matching engine, 68.9M ops/s on one thread with zero heap allocations |
+| [vecstore](https://github.com/Bosc01/vecstore) | HNSW written from scratch in NumPy, higher recall than FAISS HNSW at matched settings |
+| [medical-case-retrieval-agent](https://github.com/Bosc01/medical-case-retrieval-agent) | Cross-encoder reranking over 764 PubMed case reports, with the negative results kept |
+| [stay](https://github.com/Bosc01/stay) | Claude-backed triage that helps dog owners before a shelter surrender |
+
+**Stack:** Python, C++, TypeScript, FastAPI, React, Expo, Supabase, Redis, FAISS, Claude API
+
+**Reach me:** [LinkedIn](https://www.linkedin.com/in/harekas) · harekas@utexas.edu
+
+<img src="https://streak-stats.demolab.com?user=Bosc01&theme=dark&hide_border=true" alt="GitHub streak stats" />
