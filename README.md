@@ -36,7 +36,7 @@
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Bosc01/stay">stay</a></h3>
-<p>Triage for dog owners close to a shelter surrender. In a pilot with Austin Pets Alive.</p>
+<p>Triage for dog owners close to a shelter surrender.</p>
 <p><b>Live at <a href="https://trystay.org">trystay.org</a></b></p>
 </td>
 <td width="50%" valign="top">
