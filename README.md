@@ -18,7 +18,7 @@
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Bosc01/vecstore">vecstore</a></h3>
 <p>HNSW vector search written from scratch in NumPy. FAISS is still about 15x faster.</p>
-<p><b>0.601 recall@10, FAISS HNSW 0.563</b></p>
+<p><b>0.756 to 0.905 recall@10 on 100,000 word vectors</b></p>
 </td>
 </tr>
 <tr>
