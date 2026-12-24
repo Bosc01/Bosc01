@@ -27,6 +27,7 @@
 <h3><a href="https://github.com/Bosc01/pawmatch">pawmatch</a></h3>
 <p>Lost-dog matching from a photo, with DINOv2 fine-tuned and tested on 277 unseen dogs.</p>
 <p><b>81.09% to 93.84% rank-1</b></p>
+<p><a href="https://bosc01.github.io/pawmatch/">Try the demo</a></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Bosc01/medical-case-retrieval-agent">medical-case-retrieval-agent</a></h3>
