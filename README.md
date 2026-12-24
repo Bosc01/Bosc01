@@ -14,6 +14,7 @@
 <h3><a href="https://github.com/Bosc01/limit-order-book">limit-order-book</a></h3>
 <p>C++20 matching engine with zero heap allocations in the measured region.</p>
 <p><b>68.9M ops/s on one thread</b></p>
+<p>Picks the same order as NASDAQ in 97.2% of 164,997 real trades</p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Bosc01/vecstore">vecstore</a></h3>
