@@ -1,50 +1,26 @@
-<img src="banner.svg" alt="Harekas Bindra. Backend systems, retrieval, and LLM agents. CS and Linguistics at UT Austin." width="100%">
+## Harekas Bindra
+
+CS and Linguistics at UT Austin. I build backend systems, retrieval pipelines, and LLM agents, and I measure whether they work.
+
+[LinkedIn](https://www.linkedin.com/in/harekas) · [harekas@utexas.edu](mailto:harekas@utexas.edu)
 
 **Now:** Engineering at [BetterCampus](https://bettercampus.com), a browser extension used by 2M+ students. 70+ pull requests across the planner, notifications, calendar sync, Stripe webhooks, and CI.
 
 **Before:** SWE intern at IBM (HashiCorp), Summer 2026. Earlier internships at Genpact, Realproton, and Credence Management Solutions.
 
-**Looking for:** Summer 2027 SWE and AI internships. Reach me on [LinkedIn](https://www.linkedin.com/in/harekas) or at [harekas@utexas.edu](mailto:harekas@utexas.edu).
+### Systems
 
-## Projects
+- **[limit-order-book](https://github.com/Bosc01/limit-order-book)**: C++20 matching engine. 68.9M ops/s on one thread, zero heap allocations in the measured region.
+- **[vecstore](https://github.com/Bosc01/vecstore)**: HNSW written from scratch in NumPy. 0.601 recall@10 against 0.563 for FAISS HNSW, though FAISS is about 15x faster.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Bosc01/limit-order-book">limit-order-book</a></h3>
-<p>C++20 matching engine with zero heap allocations in the measured region.</p>
-<p><b>68.9M ops/s on one thread</b></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Bosc01/vecstore">vecstore</a></h3>
-<p>HNSW vector search written from scratch in NumPy. FAISS is still about 15x faster.</p>
-<p><b>0.601 recall@10, FAISS HNSW 0.563</b></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Bosc01/pawmatch">pawmatch</a></h3>
-<p>Lost-dog matching from a photo, with DINOv2 fine-tuned and tested on 277 unseen dogs.</p>
-<p><b>81.09% to 93.84% rank-1</b></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Bosc01/medical-case-retrieval-agent">medical-case-retrieval-agent</a></h3>
-<p>Two-stage search with reranking over 764 PubMed case reports.</p>
-<p><b>0.5417 to 0.5917 P@5</b></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Bosc01/stay">stay</a></h3>
-<p>Triage for dog owners close to a shelter surrender. In a pilot with Austin Pets Alive.</p>
-<p><b>Live at <a href="https://trystay.org">trystay.org</a></b></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Bosc01/nba-scout-agent">nba-scout-agent</a></h3>
-<p>Agent that writes scouting reports with a citation for every claim.</p>
-<p><b>0 wrong-player reports in 3 eval runs</b></p>
-</td>
-</tr>
-</table>
+### Machine learning and retrieval
+
+- **[pawmatch](https://github.com/Bosc01/pawmatch)**: Lost-dog matching from a photo. Fine-tuning DINOv2 raised rank-1 from 81.09% to 93.84% on 277 unseen dogs.
+- **[medical-case-retrieval-agent](https://github.com/Bosc01/medical-case-retrieval-agent)**: Two-stage search over 764 PubMed case reports. Reranking raised P@5 from 0.5417 to 0.5917.
+
+### LLM products
+
+- **[stay](https://github.com/Bosc01/stay)**: Triage for dog owners close to a shelter surrender. Live at [trystay.org](https://trystay.org).
+- **[nba-scout-agent](https://github.com/Bosc01/nba-scout-agent)**: Agent that writes cited scouting reports. Zero wrong-player reports in 3 logged eval runs of 8 players.
 
 **Stack:** Python, C++, TypeScript, FastAPI, React, Expo, Supabase, Redis, FAISS, Claude API
