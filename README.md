@@ -40,7 +40,7 @@
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Bosc01/stay">stay</a></h3>
 <p>Triage for dog owners close to a shelter surrender. Safety rules are tested against the live model.</p>
-<p><b>41 to 46 of 46 dangerous cases caught</b></p>
+<p><b>41 to 46 of 46 dangerous test cases caught</b></p>
 <p><a href="https://trystay.org">Try it at trystay.org</a></p>
 </td>
 <td width="50%" valign="top">
