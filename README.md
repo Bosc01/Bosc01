@@ -15,6 +15,7 @@
 <p>C++20 matching engine with zero heap allocations in the measured region.</p>
 <p><b>68.9M ops/s on one thread</b></p>
 <p>Picks the same order as NASDAQ in 97.2% of 164,997 real trades</p>
+<p><a href="https://bosc01.github.io/limit-order-book/">Try it in your browser</a></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Bosc01/vecstore">vecstore</a></h3>
@@ -47,7 +48,7 @@
 <h3><a href="https://github.com/Bosc01/nba-scout-agent">nba-scout-agent</a></h3>
 <p>Agent that writes basketball scouting reports from live stats and lists its sources.</p>
 <p><b>Right team for 17 of 17 players</b></p>
-<p>0 wrong players in 62 test runs</p>
+<p>0 wrong players in 108 test runs</p>
 <p><a href="https://nbascout.app">Try it at nbascout.app</a></p>
 </td>
 </tr>
