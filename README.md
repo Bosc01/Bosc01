@@ -19,7 +19,7 @@
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Bosc01/vecstore">vecstore</a></h3>
-<p>HNSW vector search written from scratch in NumPy. FAISS is still about 15x faster.</p>
+<p>HNSW vector search written from scratch in NumPy. FAISS is still about 13x faster.</p>
 <p><b>0.756 to 0.905 recall@10 on 100,000 word vectors</b></p>
 </td>
 </tr>
@@ -48,7 +48,7 @@
 <h3><a href="https://github.com/Bosc01/nba-scout-agent">nba-scout-agent</a></h3>
 <p>Agent that writes basketball scouting reports from live stats and lists its sources.</p>
 <p><b>Right team for 17 of 17 players</b></p>
-<p>0 wrong players in 108 test runs</p>
+<p>0 wrong players in 165 test runs</p>
 <p><a href="https://nbascout.app">Try it at nbascout.app</a></p>
 </td>
 </tr>
