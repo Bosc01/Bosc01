@@ -48,7 +48,7 @@
 <h3><a href="https://github.com/Bosc01/nba-scout-agent">nba-scout-agent</a></h3>
 <p>Agent that writes basketball scouting reports from live stats and lists its sources.</p>
 <p><b>Right team for 17 of 17 players</b></p>
-<p>0 wrong players in 165 test runs</p>
+<p>0 wrong players in 279 test runs</p>
 <p><a href="https://nbascout.app">Try it at nbascout.app</a></p>
 </td>
 </tr>
