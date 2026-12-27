@@ -28,12 +28,14 @@
 <h3><a href="https://github.com/Bosc01/pawmatch">pawmatch</a></h3>
 <p>Lost-dog matching from a photo, with DINOv2 fine-tuned and tested on 277 unseen dogs.</p>
 <p><b>81.09% to 93.84% rank-1</b></p>
+<p>66.91% to 90.71% on the photo pairs that look least alike</p>
 <p><a href="https://bosc01.github.io/pawmatch/">Try the demo</a></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Bosc01/medical-case-retrieval-agent">medical-case-retrieval-agent</a></h3>
 <p>Two-stage search with reranking over 764 PubMed case reports.</p>
 <p><b>0.5417 to 0.5917 P@5</b></p>
+<p>237 of 241 claims in the written answers passed the source checks</p>
 <p><a href="https://bosc01.github.io/medical-case-retrieval-agent/">See what reranking changed</a></p>
 </td>
 </tr>
@@ -48,7 +50,7 @@
 <h3><a href="https://github.com/Bosc01/nba-scout-agent">nba-scout-agent</a></h3>
 <p>Agent that writes basketball scouting reports from live stats and lists its sources.</p>
 <p><b>Right team for 17 of 17 players</b></p>
-<p>0 wrong players in 279 test runs</p>
+<p>0 wrong players in 285 test runs</p>
 <p><a href="https://nbascout.app">Try it at nbascout.app</a></p>
 </td>
 </tr>
