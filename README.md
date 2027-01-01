@@ -1,6 +1,6 @@
 <img src="banner.svg" alt="Harekas Bindra. CS and Linguistics at UT Austin. I build backend systems, search, and LLM agents." width="100%">
 
-**Now:** Engineering at [BetterCampus](https://bettercampus.com), a browser extension used by 2M+ students. 70+ pull requests across the planner, notifications, calendar sync, Stripe webhooks, and CI.
+**Now:** Engineering at [BetterCampus](https://bettercampus.com), a browser extension used by 2M+ students. 190 merged pull requests across the planner, notifications, calendar sync, Stripe webhooks, and CI.
 
 **Before:** SWE intern at IBM (HashiCorp), Summer 2026. Earlier internships at Genpact, Realproton, and Credence Management Solutions.
 
